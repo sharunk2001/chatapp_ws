@@ -1,0 +1,10 @@
+/* clean modern chat style */
+.chat-container{ border-radius:12px; overflow:hidden; }
+.chat-messages{ height:420px; overflow:auto; background: #f7fafc; }
+.message{ max-width:70%; }
+.bubble{ padding:10px 14px; border-radius:12px; margin-top:4px; }
+.self .bubble{ background:#0d6efd; color:#fff; }
+.other .bubble{ background:#e9ecef; color:#111; }
+.meta{ font-size:12px; color:#6c757d; }
+/* responsive */
+@media (max-width:576px){ .chat-messages{ height:60vh; } }

@@ -1,0 +1,4 @@
+Django==5.2.5
+channels==4.0.0
+daphne
+channels_redis
